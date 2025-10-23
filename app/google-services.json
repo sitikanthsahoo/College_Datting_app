@@ -7,7 +7,7 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:232371903013:android:a663b9e0ce8e85fd3f7dcc",
+        "mobilesdk_app_id": "use your own",
         "android_client_info": {
           "package_name": "com.example.aiusing_college_datting_app"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBLx_5llVeZC0fAd-uCZfylTpNZJpi6960"
+          "current_key": " *Use your own* "
         }
       ],
       "services": {
