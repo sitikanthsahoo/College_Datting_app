@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "232371903013",
+    "project_id": "aiusingcollegedatting-app",
+    "storage_bucket": "aiusingcollegedatting-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232371903013:android:a663b9e0ce8e85fd3f7dcc",
+        "android_client_info": {
+          "package_name": "com.example.aiusing_college_datting_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLx_5llVeZC0fAd-uCZfylTpNZJpi6960"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
